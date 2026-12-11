@@ -9,3 +9,6 @@ Sheet Music/Tabs viewing
 
 Buttt....! with the downside of constant bugs and laggy
 if you want more features and dont care about lag(or have a insane computer), or bugs this is for you!
+
+# Read More at
+https://github.com/scplogbot-wq/cadence
